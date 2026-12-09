@@ -1,0 +1,21 @@
+CREATE TABLE Department (
+    dept_id INT PRIMARY KEY,
+    dept_name VARCHAR(30)
+);
+
+CREATE TABLE Student (
+    id INT PRIMARY KEY,
+    name VARCHAR(30),
+    dept_id INT
+);
+INSERT INTO Department VALUES
+(1, 'CSE'),
+(2, 'IT'),
+(3, 'ECE'),
+(4, 'EEE');
+
+INSERT INTO Student VALUES
+(101, 'Arun', 1),
+(102, 'Bala', 2),
+(103, 'Kumar', 1),
+(104, 'Ravi', 5);
